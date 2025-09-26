@@ -8,6 +8,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
 
 <style>
+/* CSS 시작: 단일 파일에 스타일 포함 */
 :root{
   --bg:#fffafc;
   --pink:#ff6fa3;
@@ -156,7 +157,7 @@ body{
   overflow:hidden;
   padding:10px;
   box-shadow:0 8px 18px rgba(0,0,0,0.04);
-  transition: transform .18s, box-shadow .18s; /* Hover 효과 부드럽게 */
+  transition: transform .18s, box-shadow .18s; 
 }
 .card:hover{ transform: translateY(-6px); }
 .card img{ width:100%; height:160px; object-fit:cover; border-radius:8px; display:block; }
@@ -170,7 +171,7 @@ body{
   border:1px solid rgba(0,0,0,0.03);
 }
 .blog-item h3{ margin:0 0 6px 0; font-size:16px; }
-.blog-item a { text-decoration:none; color:var(--text); } /* 블로그 링크 스타일 */
+.blog-item a { text-decoration:none; color:var(--text); } 
 .blog-item p{ margin:0; color:var(--muted); }
 
 /* 유튜브 썸네일 행 */
@@ -237,6 +238,7 @@ body{
   .hero h1{ font-size:36px; }
   .nav{ display:none; }
 }
+/* CSS 끝 */
 </style>
 </head>
 <body>
@@ -337,7 +339,7 @@ body{
 
     <section id="gallery" class="section" aria-labelledby="gallery-title">
     <h2 id="gallery-title">Gallery <span class="small">— 작품 모음</span></h2>
-    <div class="subtitle">사진을 클릭하면 크게 보입니다. (로컬 업로드 가능)</div>
+    <div class="subtitle">사진을 클릭하면 크게 보입니다. (images/ 폴더에 파일 업로드 필수)</div>
 
     <div class="gallery-grid" id="galleryGrid">
             
